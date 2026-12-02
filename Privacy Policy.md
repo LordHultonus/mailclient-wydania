@@ -1,6 +1,6 @@
 # Polityka prywatności — Terminal Poczty
 
-**Aktualizacja:** 2 grudnia 2026 r.  
+**Aktualizacja:** 3 grudnia 2026 r.  
 Dotyczy wersji instalowanej bezpośrednio oraz wersji dostarczanej przez Microsoft Store.
 
 ## Co zbiera twórca aplikacji
@@ -20,6 +20,7 @@ Aplikacja nie wysyła poczty ani logów twórcy. Połączenia zewnętrzne wykonu
 - **Microsoft Store albo GitHub** dostarcza aktualizacje zależnie od źródła instalacji. Te usługi mogą przetwarzać techniczne dane żądania, takie jak adres IP i czas połączenia, według własnych polityk. Microsoft Store może też przetwarzać dane związane z instalacją i aktualizacją aplikacji.
 - **Wykrywanie ustawień poczty** może wysłać samą domenę adresu do bazy konfiguracji Mozilla/Thunderbird, zapytać DNS lub pobrać konfigurację z serwera tej domeny. Nie wymaga to wysyłania pełnej treści skrzynki do tych usług.
 - **Obrazy z wiadomości** są domyślnie blokowane. Jeśli użytkownik zażąda ich pobrania, serwer obrazu może zobaczyć adres IP i żądany adres obrazu. Aplikacja nie pobiera obrazów śledzących ani z adresów lokalnej sieci.
+- **Urząd certyfikacji (S/MIME)** — gdy użytkownik otworzy list podpisany S/MIME, a nadawca nie dołączył certyfikatu pośredniego, aplikacja pobiera ten publiczny certyfikat spod adresu zapisanego w certyfikacie nadawcy (tak samo robi Outlook) i zapamiętuje go lokalnie, więc przy kolejnych listach od tego urzędu już się z nim nie łączy. Serwer urzędu może zobaczyć adres IP i to, że pobrano certyfikat. Połączenie odbywa się bez ciasteczek i bez nagłówka Referer, nigdy z adresami lokalnej sieci, a do urzędu nie trafia treść listu ani adres użytkownika.
 
 Każda z tych usług działa na własnych zasadach prywatności. Powyższe połączenia nie oznaczają, że twórca aplikacji otrzymuje te dane.
 
